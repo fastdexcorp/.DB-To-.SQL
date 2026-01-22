@@ -2,10 +2,6 @@
 
 A simple .database to .sql converter written in Python.
 
-# IMAGES
-
-![image](https://github.com/user-attachments/assets/3291189f-640b-4cde-adda-921bb12a45f2)
-
 # SETUP 
 
 - Python (PIP)
